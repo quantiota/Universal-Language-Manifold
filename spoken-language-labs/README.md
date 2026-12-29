@@ -2,7 +2,7 @@
 
 The spoken input of the Universal Language Manifold: raw speech read wave by wave, as the SKA learner will read it. The labs follow the SKA-ECG pipeline ([SKA-ECG-Heart-Rate-Variability](https://github.com/quantiota/SKA-ECG-Heart-Rate-Variability), `complex-events/`): one step per wave, the real time between steps, and the change of each wave's phasor as the learner's input.
 
-Corpus so far: Genesis in Hebrew, one narrator (`../scripture/hebrew/torah/genesis.mp3`, 4.6 h, 16 kHz mono, Talking Bibles International), and its text (`../scripture/hebrew/text/`, Westminster Leningrad Codex).
+Corpus so far: Genesis in Hebrew, one narrator (`genesis.mp3`, 4.6 h, 16 kHz mono, Talking Bibles International; the recording is not included in this repository), and its text (`../scripture/hebrew/text/`, Westminster Leningrad Codex).
 
 ## Lab 1 — the wave surface (`lab1-wave-surface/`)
 
@@ -63,35 +63,12 @@ Verses so far, Gen 1:1 to 1:10, in the recording: Gen 1:1, 4.77 s (11.16–15.93
 | Gen 1:9, 1 | [`ska_Gen.1.9_hall_scale1.png`](lab3-verse-learning/figures/ska_Gen.1.9_hall_scale1.png) | [`ska_Gen.1.9_hall_scale1.csv`](lab3-verse-learning/results/ska_Gen.1.9_hall_scale1.csv) |
 | Gen 1:10, 1 | [`ska_Gen.1.10_hall_scale1.png`](lab3-verse-learning/figures/ska_Gen.1.10_hall_scale1.png) | [`ska_Gen.1.10_hall_scale1.csv`](lab3-verse-learning/results/ska_Gen.1.10_hall_scale1.csv) |
 
-**Cubes** (scale 1). Each opens in the browser (GitHub Pages), or in a headset (WebXR); each is also one standalone HTML file in `lab3-verse-learning/vr/`. Colours: the voiced stretches of the verse, split at gaps of more than 20 ms, dark = early, light = late. The replays play the verse with the narrator's voice; the points appear wave by wave at the time they are spoken (1× = real time).
-
-| verse | | cube | replay with the voice |
-|---|---|---|---|
-| Gen 1:1 | (z, ż, P) | [`ska_Gen.1.1_hall_scale1_vr.html`](https://quantiota.github.io/Universal-Language-Manifold/spoken-language-labs/lab3-verse-learning/vr/ska_Gen.1.1_hall_scale1_vr.html) | [`ska_Gen.1.1_hall_scale1_vr_replay.html`](https://quantiota.github.io/Universal-Language-Manifold/spoken-language-labs/lab3-verse-learning/vr/ska_Gen.1.1_hall_scale1_vr_replay.html) |
-| Gen 1:1 | (z, ż, H) | [`ska_Gen.1.1_hall_scale1_entropy_vr.html`](https://quantiota.github.io/Universal-Language-Manifold/spoken-language-labs/lab3-verse-learning/vr/ska_Gen.1.1_hall_scale1_entropy_vr.html) | [`ska_Gen.1.1_hall_scale1_entropy_vr_replay.html`](https://quantiota.github.io/Universal-Language-Manifold/spoken-language-labs/lab3-verse-learning/vr/ska_Gen.1.1_hall_scale1_entropy_vr_replay.html) |
-| Gen 1:2 | (z, ż, P) | [`ska_Gen.1.2_hall_scale1_vr.html`](https://quantiota.github.io/Universal-Language-Manifold/spoken-language-labs/lab3-verse-learning/vr/ska_Gen.1.2_hall_scale1_vr.html) | [`ska_Gen.1.2_hall_scale1_vr_replay.html`](https://quantiota.github.io/Universal-Language-Manifold/spoken-language-labs/lab3-verse-learning/vr/ska_Gen.1.2_hall_scale1_vr_replay.html) |
-| Gen 1:2 | (z, ż, H) | [`ska_Gen.1.2_hall_scale1_entropy_vr.html`](https://quantiota.github.io/Universal-Language-Manifold/spoken-language-labs/lab3-verse-learning/vr/ska_Gen.1.2_hall_scale1_entropy_vr.html) | [`ska_Gen.1.2_hall_scale1_entropy_vr_replay.html`](https://quantiota.github.io/Universal-Language-Manifold/spoken-language-labs/lab3-verse-learning/vr/ska_Gen.1.2_hall_scale1_entropy_vr_replay.html) |
-| Gen 1:3 | (z, ż, P) | [`ska_Gen.1.3_hall_scale1_vr.html`](https://quantiota.github.io/Universal-Language-Manifold/spoken-language-labs/lab3-verse-learning/vr/ska_Gen.1.3_hall_scale1_vr.html) | [`ska_Gen.1.3_hall_scale1_vr_replay.html`](https://quantiota.github.io/Universal-Language-Manifold/spoken-language-labs/lab3-verse-learning/vr/ska_Gen.1.3_hall_scale1_vr_replay.html) |
-| Gen 1:3 | (z, ż, H) | [`ska_Gen.1.3_hall_scale1_entropy_vr.html`](https://quantiota.github.io/Universal-Language-Manifold/spoken-language-labs/lab3-verse-learning/vr/ska_Gen.1.3_hall_scale1_entropy_vr.html) | [`ska_Gen.1.3_hall_scale1_entropy_vr_replay.html`](https://quantiota.github.io/Universal-Language-Manifold/spoken-language-labs/lab3-verse-learning/vr/ska_Gen.1.3_hall_scale1_entropy_vr_replay.html) |
-| Gen 1:4 | (z, ż, P) | [`ska_Gen.1.4_hall_scale1_vr.html`](https://quantiota.github.io/Universal-Language-Manifold/spoken-language-labs/lab3-verse-learning/vr/ska_Gen.1.4_hall_scale1_vr.html) | [`ska_Gen.1.4_hall_scale1_vr_replay.html`](https://quantiota.github.io/Universal-Language-Manifold/spoken-language-labs/lab3-verse-learning/vr/ska_Gen.1.4_hall_scale1_vr_replay.html) |
-| Gen 1:4 | (z, ż, H) | [`ska_Gen.1.4_hall_scale1_entropy_vr.html`](https://quantiota.github.io/Universal-Language-Manifold/spoken-language-labs/lab3-verse-learning/vr/ska_Gen.1.4_hall_scale1_entropy_vr.html) | [`ska_Gen.1.4_hall_scale1_entropy_vr_replay.html`](https://quantiota.github.io/Universal-Language-Manifold/spoken-language-labs/lab3-verse-learning/vr/ska_Gen.1.4_hall_scale1_entropy_vr_replay.html) |
-| Gen 1:5 | (z, ż, P) | [`ska_Gen.1.5_hall_scale1_vr.html`](https://quantiota.github.io/Universal-Language-Manifold/spoken-language-labs/lab3-verse-learning/vr/ska_Gen.1.5_hall_scale1_vr.html) | [`ska_Gen.1.5_hall_scale1_vr_replay.html`](https://quantiota.github.io/Universal-Language-Manifold/spoken-language-labs/lab3-verse-learning/vr/ska_Gen.1.5_hall_scale1_vr_replay.html) |
-| Gen 1:5 | (z, ż, H) | [`ska_Gen.1.5_hall_scale1_entropy_vr.html`](https://quantiota.github.io/Universal-Language-Manifold/spoken-language-labs/lab3-verse-learning/vr/ska_Gen.1.5_hall_scale1_entropy_vr.html) | [`ska_Gen.1.5_hall_scale1_entropy_vr_replay.html`](https://quantiota.github.io/Universal-Language-Manifold/spoken-language-labs/lab3-verse-learning/vr/ska_Gen.1.5_hall_scale1_entropy_vr_replay.html) |
-| Gen 1:6 | (z, ż, P) | [`ska_Gen.1.6_hall_scale1_vr.html`](https://quantiota.github.io/Universal-Language-Manifold/spoken-language-labs/lab3-verse-learning/vr/ska_Gen.1.6_hall_scale1_vr.html) | [`ska_Gen.1.6_hall_scale1_vr_replay.html`](https://quantiota.github.io/Universal-Language-Manifold/spoken-language-labs/lab3-verse-learning/vr/ska_Gen.1.6_hall_scale1_vr_replay.html) |
-| Gen 1:6 | (z, ż, H) | [`ska_Gen.1.6_hall_scale1_entropy_vr.html`](https://quantiota.github.io/Universal-Language-Manifold/spoken-language-labs/lab3-verse-learning/vr/ska_Gen.1.6_hall_scale1_entropy_vr.html) | [`ska_Gen.1.6_hall_scale1_entropy_vr_replay.html`](https://quantiota.github.io/Universal-Language-Manifold/spoken-language-labs/lab3-verse-learning/vr/ska_Gen.1.6_hall_scale1_entropy_vr_replay.html) |
-| Gen 1:7 | (z, ż, P) | [`ska_Gen.1.7_hall_scale1_vr.html`](https://quantiota.github.io/Universal-Language-Manifold/spoken-language-labs/lab3-verse-learning/vr/ska_Gen.1.7_hall_scale1_vr.html) | [`ska_Gen.1.7_hall_scale1_vr_replay.html`](https://quantiota.github.io/Universal-Language-Manifold/spoken-language-labs/lab3-verse-learning/vr/ska_Gen.1.7_hall_scale1_vr_replay.html) |
-| Gen 1:7 | (z, ż, H) | [`ska_Gen.1.7_hall_scale1_entropy_vr.html`](https://quantiota.github.io/Universal-Language-Manifold/spoken-language-labs/lab3-verse-learning/vr/ska_Gen.1.7_hall_scale1_entropy_vr.html) | [`ska_Gen.1.7_hall_scale1_entropy_vr_replay.html`](https://quantiota.github.io/Universal-Language-Manifold/spoken-language-labs/lab3-verse-learning/vr/ska_Gen.1.7_hall_scale1_entropy_vr_replay.html) |
-| Gen 1:8 | (z, ż, P) | [`ska_Gen.1.8_hall_scale1_vr.html`](https://quantiota.github.io/Universal-Language-Manifold/spoken-language-labs/lab3-verse-learning/vr/ska_Gen.1.8_hall_scale1_vr.html) | [`ska_Gen.1.8_hall_scale1_vr_replay.html`](https://quantiota.github.io/Universal-Language-Manifold/spoken-language-labs/lab3-verse-learning/vr/ska_Gen.1.8_hall_scale1_vr_replay.html) |
-| Gen 1:8 | (z, ż, H) | [`ska_Gen.1.8_hall_scale1_entropy_vr.html`](https://quantiota.github.io/Universal-Language-Manifold/spoken-language-labs/lab3-verse-learning/vr/ska_Gen.1.8_hall_scale1_entropy_vr.html) | [`ska_Gen.1.8_hall_scale1_entropy_vr_replay.html`](https://quantiota.github.io/Universal-Language-Manifold/spoken-language-labs/lab3-verse-learning/vr/ska_Gen.1.8_hall_scale1_entropy_vr_replay.html) |
-| Gen 1:9 | (z, ż, P) | [`ska_Gen.1.9_hall_scale1_vr.html`](https://quantiota.github.io/Universal-Language-Manifold/spoken-language-labs/lab3-verse-learning/vr/ska_Gen.1.9_hall_scale1_vr.html) | [`ska_Gen.1.9_hall_scale1_vr_replay.html`](https://quantiota.github.io/Universal-Language-Manifold/spoken-language-labs/lab3-verse-learning/vr/ska_Gen.1.9_hall_scale1_vr_replay.html) |
-| Gen 1:9 | (z, ż, H) | [`ska_Gen.1.9_hall_scale1_entropy_vr.html`](https://quantiota.github.io/Universal-Language-Manifold/spoken-language-labs/lab3-verse-learning/vr/ska_Gen.1.9_hall_scale1_entropy_vr.html) | [`ska_Gen.1.9_hall_scale1_entropy_vr_replay.html`](https://quantiota.github.io/Universal-Language-Manifold/spoken-language-labs/lab3-verse-learning/vr/ska_Gen.1.9_hall_scale1_entropy_vr_replay.html) |
-| Gen 1:10 | (z, ż, P) | [`ska_Gen.1.10_hall_scale1_vr.html`](https://quantiota.github.io/Universal-Language-Manifold/spoken-language-labs/lab3-verse-learning/vr/ska_Gen.1.10_hall_scale1_vr.html) | [`ska_Gen.1.10_hall_scale1_vr_replay.html`](https://quantiota.github.io/Universal-Language-Manifold/spoken-language-labs/lab3-verse-learning/vr/ska_Gen.1.10_hall_scale1_vr_replay.html) |
-| Gen 1:10 | (z, ż, H) | [`ska_Gen.1.10_hall_scale1_entropy_vr.html`](https://quantiota.github.io/Universal-Language-Manifold/spoken-language-labs/lab3-verse-learning/vr/ska_Gen.1.10_hall_scale1_entropy_vr.html) | [`ska_Gen.1.10_hall_scale1_entropy_vr_replay.html`](https://quantiota.github.io/Universal-Language-Manifold/spoken-language-labs/lab3-verse-learning/vr/ska_Gen.1.10_hall_scale1_entropy_vr_replay.html) |
+**Cubes** (scale 1). `build_verse_vr.py` and `make_entropy_cube.py` build each cube as one standalone HTML file in `lab3-verse-learning/vr/`, which opens in the browser or in a headset (WebXR); the cubes and replays are not included in this repository. Colours: the voiced stretches of the verse, split at gaps of more than 20 ms, dark = early, light = late.
 
 - `plot_verse.py`: the figure of a run (x, H and P against time, and the space (z, ż, P)).
 - `build_verse_vr.py`: the cube (z, ż, P), from `vr/ska_vr_template.html`, the template of the SKA-ECG cubes.
 - `make_entropy_cube.py`: the same cube with the entropy H as the vertical axis.
-- `add_replay.py`: the replay, with the sound of the verse cut from the recording.
+- `add_replay.py`: the replay, with the sound of the verse cut from the recording (local use only).
 
 The SKA engine is not published; its results are in `results/`, one row per step:
 
@@ -106,7 +83,7 @@ The SKA engine is not published; its results are in `results/`, one row per step
 | `delta_t` | the time since the previous wave (s), gaps included |
 | `P`, `zdot` | P = exp(−\|ΔH/H\|) and ż = dz/dt |
 
-**Reproduce.** From the public recording and these CSV files:
+**Reproduce.** From the recording (Talking Bibles International, not included in this repository, placed at `scripture/hebrew/torah/genesis.mp3`) and these CSV files:
 
 1. Build the Lab 1 data (`lab1-wave-surface/data/`, not in git, 551 MB): `python wave_surface.py --seconds 0` in `lab1-wave-surface/` (about 13 min, needs ffmpeg).
 2. Check the learner's input against it (run in `spoken-language-labs/`): every row's `ret` and `x_input` follow from the phasors of its wave and of the wave before it.
@@ -121,7 +98,7 @@ The SKA engine is not published; its results are in `results/`, one row per step
    ```
 
    The verse boundaries are in `lab2-verse-alignment/genesis_verses.tsv` (`first_wave`, `end_wave`); the times in `t_s` are the wave starts of the Lab 1 data.
-3. Draw the figures, the cubes and the replays from the CSV files (the commands below, in `lab3-verse-learning/`). They read only `results/`, the template, `genesis_verses.tsv` and, for the replays, the recording `scripture/hebrew/torah/genesis.mp3` of this repository; they do not need the Lab 1 data.
+3. Draw the figures, the cubes and the replays from the CSV files (the commands below, in `lab3-verse-learning/`). They read only `results/`, the template, `genesis_verses.tsv` and, for the replays, the recording at `scripture/hebrew/torah/genesis.mp3`; they do not need the Lab 1 data.
 
 ```bash
 python plot_verse.py Gen.1.1 all 1

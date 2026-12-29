@@ -2,6 +2,8 @@
 
 Genesis read wave by wave: one wave = one voice cycle, 16 phasors per wave (harmonics 1–16), and the gaps (silence or voiceless) kept as real time.
 
+The scripts read the recording at `../scripture/hebrew/torah/genesis.mp3` (the recording is not included in this repository).
+
 - `wave_surface.py`: the waves, their surface w(n, φ), their phasors and the gaps → `data/` (not in git) and `figures/`
 - `plot_waves.py`: the waves rebuilt from their 16 phasors, drawn on the real audio
 - `figures/`: the surface of the first 60 s and of the whole recording; the waves on the audio at 11 s
