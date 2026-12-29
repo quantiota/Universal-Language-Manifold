@@ -138,10 +138,9 @@ Bouarfa Mahi — [info@quantiota.org](mailto:info@quantiota.org)
 
 
 ## License Notice
-This repository and its contents are licensed under a Creative Commons Attribution–NonCommercial–NoDerivatives 4.0 International License.
+This repository is licensed under a Creative Commons Attribution–NonCommercial–NoDerivatives 4.0 International License (CC BY-NC-ND 4.0): https://creativecommons.org/licenses/by-nc-nd/4.0/
 
-No redistribution, reproduction, or modification is permitted without prior written permission from Bouarfa Mahi | Quantiota.
-
-Free for academic and non-commercial use with attribution, no derivative works.
+Files that carry their own licence, such as third-party code, remain under that licence.
+Any use beyond this licence, including commercial use and modified versions, requires prior written consent from Bouarfa Mahi | Quantiota.
 
 
