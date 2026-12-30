@@ -2,7 +2,7 @@
 
 The spoken input of the Universal Language Manifold: raw speech read wave by wave, as the SKA learner will read it. The labs follow the SKA-ECG pipeline ([SKA-ECG-Heart-Rate-Variability](https://github.com/quantiota/SKA-ECG-Heart-Rate-Variability), `complex-events/`): one step per wave, the real time between steps, and the change of each wave's phasor as the learner's input.
 
-Corpus so far: Genesis in Hebrew, one narrator (`genesis.mp3`, 4.6 h, 16 kHz mono, Talking Bibles International; the recording is not included in this repository), and its text (`../scripture/hebrew/text/`, Westminster Leningrad Codex).
+Corpus so far: Genesis in Hebrew, one narrator (`genesis.mp3`, 4.6 h, 16 kHz mono, from [Mechon Mamre](https://mechon-mamre.org/p/pt/pt00.htm#mp3), the book-by-book recording; the recording is not included in this repository), and its text (`../scripture/hebrew/text/`, Westminster Leningrad Codex).
 
 ## Lab 1 — the wave surface (`lab1-wave-surface/`)
 
@@ -83,7 +83,7 @@ The SKA engine is not published; its results are in `results/`, one row per step
 | `delta_t` | the time since the previous wave (s), gaps included |
 | `P`, `zdot` | P = exp(−\|ΔH/H\|) and ż = dz/dt |
 
-**Reproduce.** From the recording (Talking Bibles International, not included in this repository, placed at `scripture/hebrew/torah/genesis.mp3`) and these CSV files:
+**Reproduce.** From the recording ([Mechon Mamre](https://mechon-mamre.org/p/pt/pt00.htm#mp3), Genesis book by book, not included in this repository, placed at `scripture/hebrew/torah/genesis.mp3`) and these CSV files:
 
 1. Build the Lab 1 data (`lab1-wave-surface/data/`, not in git, 551 MB): `python wave_surface.py --seconds 0` in `lab1-wave-surface/` (about 13 min, needs ffmpeg).
 2. Check the learner's input against it (run in `spoken-language-labs/`): every row's `ret` and `x_input` follow from the phasors of its wave and of the wave before it.

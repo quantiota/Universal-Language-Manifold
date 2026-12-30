@@ -41,7 +41,7 @@ def main():
              t=[ks.index(v) for v in d.k], names=names, colors=[matplotlib.colors.to_hex(c) for c in ramp],
              zmax=float(d.knowledge.max()), zdmax=float(d.zdot.max()))
     harm = "all 16 harmonics, u = Σ Re ċ_h" if h == "all" else f"harmonic {h}, u = Re ċ_{h}"
-    desc = (f"{verse.replace('.', ' ', 1).replace('.', ':')} in Hebrew (Talking Bibles International, one narrator, "
+    desc = (f"{verse.replace('.', ' ', 1).replace('.', ':')} in Hebrew (one narrator, "
             f"{d.t_s.iloc[0]:.2f}–{d.t_s.iloc[-1]:.2f} s of Genesis): {len(d)} waves (voice cycles) = steps of SKA "
             f"real-time learning, fresh learner. Input: {harm}, scale {scale:g}. Horizontal axes: z = ‖Z‖ and "
             f"ż = dz/dt (1/s); vertical axis: P = exp(−|ΔH/H|). Colours: the {len(ks)} voiced stretches "

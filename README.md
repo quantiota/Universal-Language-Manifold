@@ -17,27 +17,6 @@ This repository contains the scientific and theological work on the **Universal 
 
 
 
-## Audio Dataset (2,000+ Languages)
-
-This project uses spoken Bible recordings from a source that provides **complete audio Bibles in more than 2,000 languages**.
-This dataset is uniquely suited to the Universal Language Manifold for several reasons:
-
-* **Same text across all languages**
-  Enables direct comparison of how different languages project the same geometry of meaning.
-
-* **Continuous, natural speech**
-  Ideal for extracting real-time acoustic entropy and constructing SKA-based manifold trajectories.
-
-* **Global linguistic coverage**
-  Includes nearly every major language family and many rare or endangered languages, offering an unparalleled empirical sampling of the universal manifold.
-
-* **Neutral, unchanted reading style**
-  Preserves the pure acoustic structure required for SKA entropy analysis.
-
-This multilingual corpus forms the **acoustic backbone** of the Universal Language Manifold.
-
-
-
 ## Included Papers
 
 ### 1. *Structured Knowledge Accumulation: Real-Time Discovery of the Universal Language Manifold*
