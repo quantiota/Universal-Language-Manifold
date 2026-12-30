@@ -14,10 +14,10 @@ The references of the paper draft, *Structured Knowledge Accumulation: Real-Time
 8. Houston, Stephen D. (ed.). *The First Writing: Script Invention as History and Process*. Cambridge University Press, 2004.
 9. Fischer, Steven Roger. *A History of Writing*. Reaktion Books, London, 2004.
 10. Woods, Christopher (ed.). *Visible Language: Inventions of Writing in the Ancient Middle East and Beyond*. Oriental Institute Museum Publications 32, Oriental Institute of the University of Chicago, 2010. [isac.uchicago.edu](https://isac.uchicago.edu/research/publications/oimp/oimp-32-visible-language-inventions-writing-ancient-middle-east-and)
-11. Woods, Christopher. "The Earliest Mesopotamian Writing." In C. Woods, G. Emberling and E. Teeter (eds.), *Visible Language: Inventions of Writing in the Ancient Middle East and Beyond*, pp. 33–50. [isac.uchicago.edu](https://isac.uchicago.edu/research/publications/oimp/oimp-32-visible-language-inventions-writing-ancient-middle-east-and)
+11. Woods, Christopher. "The Earliest Mesopotamian Writing." In C. Woods (ed.), *Visible Language: Inventions of Writing in the Ancient Middle East and Beyond*, Oriental Institute Museum Publications 32, Oriental Institute of the University of Chicago, 2010, pp. 33–84. [isac.uchicago.edu](https://isac.uchicago.edu/research/publications/oimp/oimp-32-visible-language-inventions-writing-ancient-middle-east-and)
 12. Englund, Robert K. "The Proto-Cuneiform Texts from the Erlenmeyer Collection: A Quantitative Overview." In P. Lombard and M. al-Khalaf (eds.), *From Sumer to Babylon: The Erlenmeyer Collection of Ancient Near Eastern Art*, Kuwait National Museum, 2015, pp. 45–62.
-13. Glassner, Jean-Jacques. *L'invention de l'écriture cunéiforme*. Éditions du Seuil, Paris, 2020.
-14. Matthews, Roger, et al. "Seals and Signs: Tracing the Origins of Writing in Ancient South-West Asia." *Antiquity* 98(400), 2024. [doi:10.15184/aqy.2024.165](https://doi.org/10.15184/aqy.2024.165)
+13. Glassner, Jean-Jacques. *Écrire à Sumer : L'invention du cunéiforme*. Éditions du Seuil, Paris, 2000.
+14. Kelley, Kathryn, Cartolano, Mattia, and Ferrara, Silvia. "Seals and Signs: Tracing the Origins of Writing in Ancient South-West Asia." *Antiquity*, 2024. [doi:10.15184/aqy.2024.165](https://doi.org/10.15184/aqy.2024.165)
 
 ## Learning from raw speech
 
